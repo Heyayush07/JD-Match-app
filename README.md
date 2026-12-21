@@ -7,7 +7,7 @@ A command-line tool that compares a resume with a job description using the Gemi
     source .venv/bin/activate      # Windows: .venv\Scripts\activate
     pip install -r requirements.txt
     cp .env.example .env           # Windows: copy .env.example .env
-
+     web.py
 Add your key from https://aistudio.google.com/apikey to `.env`.
 
 ## Run
